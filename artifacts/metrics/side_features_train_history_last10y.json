@@ -1,0 +1,18 @@
+{
+  "best_val_macro_f1": 0.8210295923917017,
+  "test_macro_f1": 0.8217717050898931,
+  "test_accuracy": 0.8198787878787879,
+  "feature_dim": 280,
+  "source_hash_dim": 16,
+  "train_size": 65686,
+  "val_size": 8203,
+  "test_size": 8250,
+  "embeddings_dir": "data/embeddings",
+  "model_path": "artifacts/model_side_features_last10y.joblib",
+  "date_filter": {
+    "min_created": "2016-11-13T07:08:36.883087+00:00",
+    "last_years": 10,
+    "min_date": null,
+    "n_reports": 82139
+  }
+}

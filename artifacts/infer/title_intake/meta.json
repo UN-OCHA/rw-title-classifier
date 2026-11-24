@@ -1,0 +1,38 @@
+{
+  "class_names": [
+    "News and Press Release",
+    "Situation Report",
+    "Map",
+    "Infographic",
+    "Analysis",
+    "Other",
+    "Assessment",
+    "Manual and Guideline",
+    "Appeal",
+    "UN Document",
+    "Evaluation and Lessons Learned"
+  ],
+  "n_layers": 3,
+  "source_hash_dim": 16,
+  "page_bins": [
+    "none",
+    "unknown",
+    "1",
+    "short",
+    "medium",
+    "long",
+    "vlong"
+  ],
+  "out_activation": "softmax",
+  "concat_order": [
+    "embedding",
+    "has_file",
+    "page_bin_onehot",
+    "source_id_hash"
+  ],
+  "title_mode": "plain+side_features",
+  "source_key": "source_id",
+  "source_joblib": "artifacts/model_side_features_intake.joblib",
+  "encoder": "minishlab/potion-multilingual-128M",
+  "date_filter": null
+}

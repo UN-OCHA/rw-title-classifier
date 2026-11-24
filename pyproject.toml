@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rw-title-classifier"
+version = "0.1.0"
+description = "Classify ReliefWeb report titles into content formats with Model2Vec"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27",
+  "joblib>=1.4",
+  "model2vec>=0.4",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "python-dotenv>=1.0",
+  "scikit-learn>=1.5",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+content = ["pypdf>=5.0", "cryptography>=3.1"]
+
+[project.scripts]
+rwtc-build-dataset = "rw_title_classifier.dataset_build:main"
+rwtc-embed = "rw_title_classifier.embed:main"
+rwtc-train = "rw_title_classifier.train:main"
+rwtc-evaluate = "rw_title_classifier.evaluate:main"
+rwtc-predict = "rw_title_classifier.predict:main"
+rwtc-train-side-features = "rw_title_classifier.side_features:main"
+rwtc-build-intake-manifest = "rw_title_classifier.intake_corpus:main"
+rwcc-build-queue = "rw_content_classifier.queue:main"
+rwcc-fetch = "rw_content_classifier.fetch:main"
+rwcc-extract-pdf = "rw_content_classifier.fetch_pdf:main_extract"
+rwcc-build-dataset = "rw_content_classifier.dataset:main"
+rwcc-embed = "rw_content_classifier.embed:main"
+rwcc-train = "rw_content_classifier.train:main"
+rwcc-eval-vs-title = "rw_content_classifier.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

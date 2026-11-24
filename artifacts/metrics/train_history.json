@@ -1,0 +1,20 @@
+{
+  "head": "mlp",
+  "hidden_layer_sizes": [
+    512,
+    128
+  ],
+  "alpha": 0.0001,
+  "max_iter": 100,
+  "n_iter": 21,
+  "best_val_macro_f1": 0.7964057230573537,
+  "history": [
+    {
+      "val_macro_f1": 0.7964057230573537
+    }
+  ],
+  "title_mode": "enhanced",
+  "train_size": 115658,
+  "val_size": 14457,
+  "embeddings_dir": "data/embeddings/enhanced"
+}

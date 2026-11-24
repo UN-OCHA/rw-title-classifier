@@ -1,0 +1,210 @@
+{
+  "accuracy": 0.821969696969697,
+  "macro_f1": 0.8133643080430507,
+  "weighted_f1": 0.8215347419191746,
+  "per_class_f1": {
+    "News and Press Release": 0.8537124802527646,
+    "Situation Report": 0.8787524366471735,
+    "Map": 0.9077246768860836,
+    "Infographic": 0.8727503705272073,
+    "Analysis": 0.6661470511821252,
+    "Other": 0.7573577501635056,
+    "Assessment": 0.792098445595855,
+    "Manual and Guideline": 0.7630769230769231,
+    "Appeal": 0.8864509051014811,
+    "UN Document": 0.9651627641347801,
+    "Evaluation and Lessons Learned": 0.6037735849056604
+  },
+  "confusion_matrix": [
+    [
+      2702,
+      66,
+      6,
+      18,
+      109,
+      63,
+      8,
+      30,
+      14,
+      3,
+      12
+    ],
+    [
+      54,
+      2254,
+      3,
+      61,
+      55,
+      21,
+      38,
+      11,
+      22,
+      1,
+      10
+    ],
+    [
+      12,
+      17,
+      1510,
+      143,
+      3,
+      4,
+      18,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      17,
+      69,
+      72,
+      2061,
+      17,
+      20,
+      42,
+      30,
+      2,
+      0,
+      8
+    ],
+    [
+      151,
+      47,
+      1,
+      11,
+      1282,
+      37,
+      86,
+      151,
+      10,
+      10,
+      106
+    ],
+    [
+      212,
+      45,
+      15,
+      34,
+      107,
+      1158,
+      21,
+      53,
+      12,
+      4,
+      27
+    ],
+    [
+      33,
+      50,
+      3,
+      26,
+      126,
+      24,
+      1223,
+      46,
+      2,
+      1,
+      50
+    ],
+    [
+      38,
+      12,
+      5,
+      12,
+      109,
+      15,
+      17,
+      1116,
+      7,
+      2,
+      46
+    ],
+    [
+      35,
+      20,
+      0,
+      7,
+      15,
+      10,
+      4,
+      32,
+      808,
+      0,
+      6
+    ],
+    [
+      23,
+      4,
+      0,
+      0,
+      6,
+      1,
+      1,
+      2,
+      0,
+      845,
+      1
+    ],
+    [
+      22,
+      16,
+      0,
+      12,
+      128,
+      17,
+      46,
+      70,
+      9,
+      2,
+      448
+    ]
+  ],
+  "by_stratum": {
+    "catalog": {
+      "accuracy": 0.8032786885245902,
+      "macro_f1": 0.8025663358173509,
+      "weighted_f1": 0.8031645977769661,
+      "n": 13420
+    },
+    "classified": {
+      "accuracy": 0.8508530544854155,
+      "macro_f1": 0.7199029816762118,
+      "weighted_f1": 0.8505408836379562,
+      "n": 1817
+    },
+    "unclassified": {
+      "accuracy": 0.8785286569717707,
+      "macro_f1": 0.8233797259794045,
+      "weighted_f1": 0.8811085758718961,
+      "n": 3507
+    }
+  },
+  "classification_report": "                                precision    recall  f1-score   support\n\n        News and Press Release     0.8190    0.8915    0.8537      3031\n              Situation Report     0.8669    0.8909    0.8788      2530\n                           Map     0.9350    0.8820    0.9077      1712\n                   Infographic     0.8642    0.8815    0.8728      2338\n                      Analysis     0.6551    0.6776    0.6661      1892\n                         Other     0.8453    0.6860    0.7574      1688\n                    Assessment     0.8132    0.7721    0.7921      1584\n          Manual and Guideline     0.7219    0.8093    0.7631      1379\n                        Appeal     0.9120    0.8623    0.8865       937\n                   UN Document     0.9735    0.9570    0.9652       883\nEvaluation and Lessons Learned     0.6275    0.5818    0.6038       770\n\n                      accuracy                         0.8220     18744\n                     macro avg     0.8212    0.8084    0.8134     18744\n                  weighted avg     0.8239    0.8220    0.8215     18744\n",
+  "test_size": 18744,
+  "feature_schema": {
+    "has_file": true,
+    "page_bins": [
+      "none",
+      "unknown",
+      "1",
+      "short",
+      "medium",
+      "long",
+      "vlong"
+    ],
+    "source_id_hash_dim": 16,
+    "concat_order": [
+      "embedding",
+      "has_file",
+      "page_bin_onehot",
+      "source_id_hash"
+    ],
+    "title_mode": "plain+side_features",
+    "source_key": "source_id"
+  },
+  "embeddings_dir": "data/embeddings/intake",
+  "title_mode": "plain+side_features",
+  "date_filter": null,
+  "used_sample_weight": true
+}

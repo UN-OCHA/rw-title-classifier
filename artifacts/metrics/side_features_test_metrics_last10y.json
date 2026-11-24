@@ -1,0 +1,193 @@
+{
+  "accuracy": 0.8198787878787879,
+  "macro_f1": 0.8217717050898931,
+  "per_class_f1": {
+    "News and Press Release": 0.8506224066390041,
+    "Situation Report": 0.8646568313021168,
+    "Map": 0.8728682170542635,
+    "Infographic": 0.8649706457925636,
+    "Analysis": 0.6807834833245103,
+    "Other": 0.8399675060926076,
+    "Assessment": 0.8467776355100298,
+    "Manual and Guideline": 0.8050369083803735,
+    "Appeal": 0.8359046283309958,
+    "UN Document": 0.9796472184531886,
+    "Evaluation and Lessons Learned": 0.5982532751091703
+  },
+  "confusion_matrix": [
+    [
+      410,
+      17,
+      2,
+      4,
+      45,
+      8,
+      1,
+      11,
+      1,
+      1,
+      6
+    ],
+    [
+      4,
+      674,
+      4,
+      30,
+      9,
+      3,
+      20,
+      9,
+      6,
+      0,
+      1
+    ],
+    [
+      1,
+      12,
+      563,
+      71,
+      4,
+      2,
+      6,
+      4,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      43,
+      44,
+      1105,
+      7,
+      17,
+      24,
+      24,
+      8,
+      0,
+      3
+    ],
+    [
+      23,
+      13,
+      0,
+      11,
+      643,
+      15,
+      62,
+      80,
+      9,
+      4,
+      55
+    ],
+    [
+      8,
+      7,
+      2,
+      6,
+      21,
+      517,
+      9,
+      35,
+      7,
+      0,
+      16
+    ],
+    [
+      1,
+      9,
+      6,
+      28,
+      68,
+      3,
+      992,
+      37,
+      0,
+      0,
+      22
+    ],
+    [
+      5,
+      8,
+      3,
+      9,
+      75,
+      14,
+      18,
+      927,
+      17,
+      2,
+      20
+    ],
+    [
+      1,
+      8,
+      0,
+      4,
+      14,
+      1,
+      2,
+      21,
+      298,
+      0,
+      5
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      3,
+      0,
+      0,
+      2,
+      0,
+      361,
+      0
+    ],
+    [
+      2,
+      7,
+      2,
+      10,
+      85,
+      23,
+      43,
+      55,
+      12,
+      1,
+      274
+    ]
+  ],
+  "classification_report": "                                precision    recall  f1-score   support\n\n        News and Press Release     0.8952    0.8103    0.8506       506\n              Situation Report     0.8436    0.8868    0.8647       760\n                           Map     0.8994    0.8479    0.8729       664\n                   Infographic     0.8646    0.8653    0.8650      1277\n                      Analysis     0.6602    0.7027    0.6808       915\n                         Other     0.8574    0.8232    0.8400       628\n                    Assessment     0.8428    0.8508    0.8468      1166\n          Manual and Guideline     0.7693    0.8443    0.8050      1098\n                        Appeal     0.8301    0.8418    0.8359       354\n                   UN Document     0.9783    0.9810    0.9796       368\nEvaluation and Lessons Learned     0.6816    0.5331    0.5983       514\n\n                      accuracy                         0.8199      8250\n                     macro avg     0.8293    0.8170    0.8218      8250\n                  weighted avg     0.8205    0.8199    0.8191      8250\n",
+  "test_size": 8250,
+  "feature_schema": {
+    "has_file": true,
+    "page_bins": [
+      "none",
+      "unknown",
+      "1",
+      "short",
+      "medium",
+      "long",
+      "vlong"
+    ],
+    "source_id_hash_dim": 16,
+    "concat_order": [
+      "embedding",
+      "has_file",
+      "page_bin_onehot",
+      "source_id_hash"
+    ],
+    "title_mode": "plain+side_features",
+    "source_key": "source_id"
+  },
+  "embeddings_dir": "data/embeddings",
+  "title_mode": "plain+side_features",
+  "date_filter": {
+    "min_created": "2016-11-13T07:08:36.883087+00:00",
+    "last_years": 10,
+    "min_date": null,
+    "n_reports": 82139
+  }
+}

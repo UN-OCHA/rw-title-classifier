@@ -1,0 +1,44 @@
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg
+
+# Data (generated locally; keep empty dir via .gitkeep)
+data/*
+!data/.gitkeep
+
+# Artifacts: ignore by default; allow small production/reference files
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/labels.json
+!artifacts/model_side_features_intake.joblib
+!artifacts/metrics/
+!artifacts/metrics/**
+artifacts/metrics/granite*
+!artifacts/infer/
+artifacts/infer/*
+!artifacts/infer/title/
+!artifacts/infer/title/**
+!artifacts/infer/title_intake/
+!artifacts/infer/title_intake/**
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,8 @@
+httpx>=0.27
+joblib>=1.4
+model2vec>=0.4
+numpy>=1.26
+pandas>=2.2
+python-dotenv>=1.0
+scikit-learn>=1.5
+tqdm>=4.66

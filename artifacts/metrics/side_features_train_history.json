@@ -1,0 +1,11 @@
+{
+  "best_val_macro_f1": 0.7952545277823743,
+  "test_macro_f1": 0.8003228156338792,
+  "test_accuracy": 0.8030847973440309,
+  "feature_dim": 280,
+  "source_hash_dim": 16,
+  "train_size": 115658,
+  "val_size": 14457,
+  "embeddings_dir": "data/embeddings",
+  "model_path": "artifacts/model_side_features.joblib"
+}
